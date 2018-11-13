@@ -11,3 +11,9 @@ Example usage:
 
         $view->assign('value', $value);
         $view->render();
+
+Know problems:
+
+> "Could not analyse class: "Saccas\Mjml\Domain\Renderer\Renderer" maybe not loaded or no autoloader? Class Saccas\Mjml\Domain\Renderer\Renderer does not exist"
+
+Try to clean the caches in the Install tool with "Clear all caches including PHP opcode cache"
