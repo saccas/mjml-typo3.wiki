@@ -1,4 +1,4 @@
-Example usage:
+**Example usage:**
 
         $view = $this->objectManager->get(\Saccas\Mjml\View\MjmlBasedView::class);
         $view->setFormat('html');
@@ -12,7 +12,7 @@ Example usage:
         $view->assign('value', $value);
         $view->render();
 
-Know problems:
+**Know problems:**
 
 > "Could not analyse class: "Saccas\Mjml\Domain\Renderer\Renderer" maybe not loaded or no autoloader? Class Saccas\Mjml\Domain\Renderer\Renderer does not exist"
 
